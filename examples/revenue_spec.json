@@ -1,0 +1,86 @@
+{
+  "width_px": 1600,
+  "height_px": 900,
+  "background_color": "#F8F8F8",
+  "rectangle_elements": [
+    {
+      "kind": "rectangle",
+      "z_index": 0,
+      "box": {
+        "x": 0.04,
+        "y": 0.05,
+        "width": 0.92,
+        "height": 0.9
+      },
+      "shape": "rounded_rectangle",
+      "fill_color": "#FFFFFF",
+      "line_color": "#D9D9D9",
+      "line_width_pt": 1.0,
+      "rotation_deg": 0.0
+    }
+  ],
+  "text_elements": [
+    {
+      "kind": "text",
+      "z_index": 10,
+      "text": "Quarterly Revenue",
+      "box": {
+        "x": 0.08,
+        "y": 0.08,
+        "width": 0.3,
+        "height": 0.08
+      },
+      "font_size_pt": 22.0,
+      "bold": true,
+      "italic": false,
+      "color": "#1F1F1F",
+      "alignment": "left",
+      "rotation_deg": 0.0
+    }
+  ],
+  "line_elements": [],
+  "chart_elements": [
+    {
+      "kind": "chart",
+      "z_index": 5,
+      "chart_type": "column",
+      "box": {
+        "x": 0.08,
+        "y": 0.2,
+        "width": 0.74,
+        "height": 0.58
+      },
+      "title": "Revenue by Quarter",
+      "categories": ["Q1", "Q2", "Q3", "Q4"],
+      "series": [
+        {
+          "name": "2025",
+          "values": [12, 18, 20, 26],
+          "categories": [],
+          "x_values": [],
+          "color": "#0B5FFF",
+          "line_width_pt": 2.0
+        }
+      ],
+      "x_axis": {
+        "title": "Quarter",
+        "show_major_gridlines": false,
+        "show_minor_gridlines": false
+      },
+      "y_axis": {
+        "title": "Revenue",
+        "min_value": 0,
+        "max_value": 30,
+        "show_major_gridlines": true,
+        "show_minor_gridlines": false
+      },
+      "legend_position": "right",
+      "show_data_labels": false,
+      "data_label_position": "outside_end",
+      "stacked": false,
+      "percent_stacked": false,
+      "show_legend": true,
+      "confidence": 1.0
+    }
+  ]
+}
